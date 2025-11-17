@@ -1,0 +1,1853 @@
+Using pre-set license
+Built from '2022.3/china_unity/release' branch; Version is '2022.3.62f1c1 (b0109b07edb8) revision 11538587'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26100) 64bit Professional' Language: 'zh' Physical Memory: 16125 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 1
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\2022.3.62f1c1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorker2
+-projectPath
+E:/PPCAT/UnityProject/Demon2
+-logFile
+Logs/AssetImportWorker2.log
+-srvPort
+12318
+Successfully changed project path to: E:/PPCAT/UnityProject/Demon2
+E:/PPCAT/UnityProject/Demon2
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [62964]  Target information:
+
+Player connection [62964]  * "[IP] 192.168.2.24 [Port] 0 [Flags] 2 [Guid] 1035557635 [EditorId] 1035557635 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-QH8BNTA) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [62964] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [62964] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+Refreshing native plugins compatible for Editor in 220.53 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.62f1c1 (b0109b07edb8)
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/2022.3.62f1c1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path E:/PPCAT/UnityProject/Demon2/Assets
+GfxDevice: creating device client; threaded=0; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce GTX 1650 (ID=0x1f0a)
+    Vendor:   NVIDIA
+    VRAM:     3935 MB
+    Driver:   32.0.15.6094
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/2022.3.62f1c1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/2022.3.62f1c1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/2022.3.62f1c1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56232
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.62f1c1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: C:/Program Files/Unity/Hub/Editor/2022.3.62f1c1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.021274 seconds.
+- Loaded All Assemblies, in  0.408 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.261 seconds
+Domain Reload Profiling: 664ms
+	BeginReloadAssembly (152ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (33ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (80ms)
+	LoadAllAssembliesAndSetupDomain (130ms)
+		LoadAssemblies (149ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (127ms)
+			TypeCache.Refresh (126ms)
+				TypeCache.ScanAssembly (112ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (261ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (213ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (15ms)
+			SetLoadedEditorAssemblies (5ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (2ms)
+			ProcessInitializeOnLoadAttributes (138ms)
+			ProcessInitializeOnLoadMethodAttributes (53ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+========================================================================
+Worker process is ready to serve import requests
+Caller must complete domain reload
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  2.161 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.993 seconds
+Domain Reload Profiling: 3150ms
+	BeginReloadAssembly (156ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (5ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (20ms)
+	RebuildCommonClasses (32ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (45ms)
+	LoadAllAssembliesAndSetupDomain (1917ms)
+		LoadAssemblies (1818ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (198ms)
+			TypeCache.Refresh (175ms)
+				TypeCache.ScanAssembly (161ms)
+			ScanForSourceGeneratedMonoScriptInfo (17ms)
+			ResolveRequiredComponents (4ms)
+	FinalizeReload (993ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (855ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (12ms)
+			SetLoadedEditorAssemblies (3ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (63ms)
+			ProcessInitializeOnLoadAttributes (703ms)
+			ProcessInitializeOnLoadMethodAttributes (60ms)
+			AfterProcessingInitializeOnLoad (15ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (9ms)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.09 seconds
+Refreshing native plugins compatible for Editor in 1.94 ms, found 3 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Unloading 5067 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 35 unused Assets / (2.9 MB). Loaded Objects now: 5524.
+Memory consumption went from 292.3 MB to 289.4 MB.
+Total: 3.789200 ms (FindLiveObjects: 0.538300 ms CreateObjectMapping: 0.288300 ms MarkObjects: 2.523200 ms  DeleteObjects: 0.438500 ms)
+
+AssetImportParameters requested are different than current active one (requested -> active):
+  custom:container-demuxer-ogg: 62fdf1f143b41e24485cea50d1cbac27 -> 
+  custom:video-decoder-ogg-theora: a1e56fd34408186e4bbccfd4996cb3dc -> 
+  custom:framework-win-MediaFoundation: 216162199b28c13a410421893ffa2e32 -> 
+  custom:CustomObjectIndexerAttribute: 9a22284fe3817be447336de3de66b15e -> 
+  custom:container-demuxer-webm: 4f35f7cbe854078d1ac9338744f61a02 -> 
+  custom:container-muxer-webm: aa71ff27fc2769a1b78a27578f13a17b -> 
+  custom:video-decoder-webm-vp8: 9c59270c3fd7afecdb556c50c9e8de78 -> 
+  custom:SearchIndexIgnoredProperties: e643bd26f0fe6173181afceb89e7c659 -> 
+  custom:AudioImporter_EditorPlatform: d09bf68614088b80899f8185d706f6e7 -> 
+  custom:video-encoder-webm-vp8: eb34c28f22e8b96e1ab97ce403110664 -> 
+  custom:audio-decoder-ogg-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+  custom:audio-encoder-webm-vorbis: bf7c407c2cedff20999df2af8eb42d56 -> 
+========================================================================
+Received Import Request.
+  Time since last request: 1476283.664266 seconds.
+  path: Assets/Texture/T_YanWu_Lm_003.png
+  artifactKey: Guid(d7fb7dae1b20b7f48bfb6c45c55976c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture/T_YanWu_Lm_003.png using Guid(d7fb7dae1b20b7f48bfb6c45c55976c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '888db9c7c20ac091c821872c5c46f381') in 0.108255 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 8.730859 seconds.
+  path: Assets/Texture/T_YanWu_Lm_003.png
+  artifactKey: Guid(d7fb7dae1b20b7f48bfb6c45c55976c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture/T_YanWu_Lm_003.png using Guid(d7fb7dae1b20b7f48bfb6c45c55976c4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'b277f479d8ac3270acc9e41bff87e557') in 0.025163 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 7326.360956 seconds.
+  path: Packages/com.unity.postprocessing/PostProcessing/Textures/SMAA/AreaTex.tga
+  artifactKey: Guid(73ec4ae984a0a0f44a2be737e41a6f2f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.postprocessing/PostProcessing/Textures/SMAA/AreaTex.tga using Guid(73ec4ae984a0a0f44a2be737e41a6f2f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e9d576504c37cc7bd344130197f329f9') in 0.041463 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 1.742244 seconds.
+  path: Packages/com.unity.postprocessing/PostProcessing/Shaders/Builtins/AutoExposure.compute
+  artifactKey: Guid(34845e0ca016b7448842e965db5890a5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.postprocessing/PostProcessing/Shaders/Builtins/AutoExposure.compute using Guid(34845e0ca016b7448842e965db5890a5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '2d2aeccf747badbf490ef0b85c97d060') in 0.199478 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.193510 seconds.
+  path: Packages/com.unity.visualeffectgraph/Editor/UIResources/VFX/exposed-dot.png
+  artifactKey: Guid(53f2a7e5f246da14c87a9fd92ecb804c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.visualeffectgraph/Editor/UIResources/VFX/exposed-dot.png using Guid(53f2a7e5f246da14c87a9fd92ecb804c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'a4b7c14689d70bce4fef314c551de3d7') in 0.215536 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Packages/com.unity.postprocessing/PostProcessing/Shaders/Builtins/ExposureHistogram.hlsl
+  artifactKey: Guid(e02724c54d545ad439d7a5fa991ae924) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.postprocessing/PostProcessing/Shaders/Builtins/ExposureHistogram.hlsl using Guid(e02724c54d545ad439d7a5fa991ae924) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'd5f6665890c35dda32585589ebdb2510') in 0.059170 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 0.418270 seconds.
+  path: Packages/com.unity.shadergraph/Editor/Resources/GraphView/Nodes/PreviewExpand.png
+  artifactKey: Guid(8df757582ef08984bb6c3510e3a9fd1e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Packages/com.unity.shadergraph/Editor/Resources/GraphView/Nodes/PreviewExpand.png using Guid(8df757582ef08984bb6c3510e3a9fd1e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '096be2acff909686e387ad0d1e61b50e') in 0.153505 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 5.349098 seconds.
+  path: Assets/Material/Explode_Flash.mat
+  artifactKey: Guid(383958c6e9e170b44a51db2bfde654d6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/Explode_Flash.mat using Guid(383958c6e9e170b44a51db2bfde654d6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'a21c76d88b5617d6e602d51f6dcf7bd4') in 0.533102 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time since last request: 15.539408 seconds.
+  path: Assets/Material/Explode_YanWuLight.mat
+  artifactKey: Guid(c011c6bc9692cab4c8fa3e45c899fc22) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Material/Explode_YanWuLight.mat using Guid(c011c6bc9692cab4c8fa3e45c899fc22) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '60e1e3813d3eadf4d6dbb6a116efa3a3') in 0.013237 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 1283.684534 seconds.
+  path: Assets/Texture/T_YanWu_Lm_004.png
+  artifactKey: Guid(ba29af258ece59e44a60d2450a140bdf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture/T_YanWu_Lm_004.png using Guid(ba29af258ece59e44a60d2450a140bdf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '0e3e298f9cff520098b963d3cd283478') in 0.016225 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 9.213438 seconds.
+  path: Assets/Texture/T_YanWu_Lm_004.png
+  artifactKey: Guid(ba29af258ece59e44a60d2450a140bdf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture/T_YanWu_Lm_004.png using Guid(ba29af258ece59e44a60d2450a140bdf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'aa6ad113aae5236e5c60294fe4a072fe') in 0.006463 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 602.880623 seconds.
+  path: Assets/Texture/T_YanWu_Lm_004.png
+  artifactKey: Guid(ba29af258ece59e44a60d2450a140bdf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Texture/T_YanWu_Lm_004.png using Guid(ba29af258ece59e44a60d2450a140bdf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '972d4b4417ba62b601ecc87521418b1a') in 0.023282 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 2740.825825 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Aura/Tex_Aura22.png
+  artifactKey: Guid(fdeac6ec33c55064197925b3b676228b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Aura/Tex_Aura22.png using Guid(fdeac6ec33c55064197925b3b676228b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '4674380f9a8677b008c1fbbd22270c0c') in 0.080672 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.014506 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Aura/Tex_Aura24.png
+  artifactKey: Guid(05f391ab6e467da449aa2ea925181aab) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Aura/Tex_Aura24.png using Guid(05f391ab6e467da449aa2ea925181aab) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'b099cfd5860b919562ed9a51a2237536') in 0.022929 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.007809 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Aura/Tex_Aura25A.png
+  artifactKey: Guid(dcd7e147429ee2240bc24185c196f55e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Aura/Tex_Aura25A.png using Guid(dcd7e147429ee2240bc24185c196f55e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'd9237d6b611b83bc4d50824b3dd1709e') in 0.140615 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Aura/Tex_Aura27A.png
+  artifactKey: Guid(b0cbe45cc43f4c04cb4e80dbc3c03612) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Aura/Tex_Aura27A.png using Guid(b0cbe45cc43f4c04cb4e80dbc3c03612) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c0c6165067bbda8dcd4da2571308c8c9') in 0.038811 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.875211 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Aura/Tex_Aura28.png
+  artifactKey: Guid(b841c2dc464e9e24587c6a13862b4854) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Aura/Tex_Aura28.png using Guid(b841c2dc464e9e24587c6a13862b4854) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'fe679066926e15312a40c9b3b4aa9ba8') in 0.047357 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 27.313892 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal01D.png
+  artifactKey: Guid(5acddedecd90c1c4a8da97ac4d317a96) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal01D.png using Guid(5acddedecd90c1c4a8da97ac4d317a96) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '3dc3833fa3d90bf0f87775095257ad39') in 0.159832 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000036 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal02B.png
+  artifactKey: Guid(6fb02a6713d144a49bab04877702a15a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal02B.png using Guid(6fb02a6713d144a49bab04877702a15a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'dabe827ecd9e3c086cb33c3bc029727c') in 0.056274 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.059835 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal02F.png
+  artifactKey: Guid(73d9f3b0e70ed6b4ebb2e3e0b30a6539) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal02F.png using Guid(73d9f3b0e70ed6b4ebb2e3e0b30a6539) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '80babdc67a3bd092d1584e5ba2a98442') in 0.107510 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.007141 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal03A_01.png
+  artifactKey: Guid(2e9b7abd0d019f94f86daf85cdf60204) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal03A_01.png using Guid(2e9b7abd0d019f94f86daf85cdf60204) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '612e88bd0b8a855f23cb47dcc6bec682') in 0.051927 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.090135 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal04A.png
+  artifactKey: Guid(46cc2e284dea2cf488620b7d706f895c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal04A.png using Guid(46cc2e284dea2cf488620b7d706f895c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '33c45bfd2c7fc34b61ca91583323186f') in 0.034927 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.082255 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal04B.png
+  artifactKey: Guid(607edf3a0bcdefe41be5abb9d7bcf2f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal04B.png using Guid(607edf3a0bcdefe41be5abb9d7bcf2f3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '78107f038085dd5aa5bad6066bd1942d') in 0.073112 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 3.664922 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal06A_Opacity.png
+  artifactKey: Guid(6464f911914b4d54b9b62e3b63ec5dc5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal06A_Opacity.png using Guid(6464f911914b4d54b9b62e3b63ec5dc5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '702660ea6be2eaf3818a04d555095890') in 0.026586 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.009761 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal06A_Specular.png
+  artifactKey: Guid(210ece070ae28344d9c16e0a9d27355f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal06A_Specular.png using Guid(210ece070ae28344d9c16e0a9d27355f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '19f444752deb88381cb63e18c938a058') in 0.038585 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.115742 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal07B_Diffuse.png
+  artifactKey: Guid(b6528906c679b9f41980dc7e4ce481b3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal07B_Diffuse.png using Guid(b6528906c679b9f41980dc7e4ce481b3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'd13a59a389b503ac4e50766bcf0dbce3') in 0.018945 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.243684 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal07F_Diffuse.png
+  artifactKey: Guid(7befd4cf0220dcf41a0306e5c87984ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal07F_Diffuse.png using Guid(7befd4cf0220dcf41a0306e5c87984ba) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '0a36607b605055bc9852b98d4e510550') in 0.020863 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal07F_Diffuse_3.png
+  artifactKey: Guid(12d87751e7e34264e930229f682638ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal07F_Diffuse_3.png using Guid(12d87751e7e34264e930229f682638ee) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e9324f04aaa339beeae5216f72c051c9') in 0.064948 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.013972 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal07G_Diffuse.png
+  artifactKey: Guid(9f952b413535e0a429aeb084fcee0a5f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal07G_Diffuse.png using Guid(9f952b413535e0a429aeb084fcee0a5f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '22f14016dc601d961ed06dbbb8b4a3ab') in 0.040361 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 3.481426 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal08A.png
+  artifactKey: Guid(cf63737de65747e42b0a77d5700aa6b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal08A.png using Guid(cf63737de65747e42b0a77d5700aa6b1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '2343a5414a3d62b6b30608d09c4a551f') in 0.006879 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.033174 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal08C.png
+  artifactKey: Guid(a9bb29311a6d6114b98ddcdac184e0c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal08C.png using Guid(a9bb29311a6d6114b98ddcdac184e0c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e117b949ab614e2e183424a55e56b745') in 0.007912 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal08D.png
+  artifactKey: Guid(f2066bb85ac5ca7499cf98e25ddbadcd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal08D.png using Guid(f2066bb85ac5ca7499cf98e25ddbadcd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '500e32a1b6f66efaabf682d99bf8ba6d') in 0.107934 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 6.691067 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal10_Diffuse.png
+  artifactKey: Guid(1a8f7432175205940b5c7ee68f24d63d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal10_Diffuse.png using Guid(1a8f7432175205940b5c7ee68f24d63d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '3d9dc33a5ec2b0b212081f4bae4c790e') in 0.060046 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.011521 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal10_Emissive.png
+  artifactKey: Guid(8345220ddf170654294094d471d16455) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Decal10_Emissive.png using Guid(8345220ddf170654294094d471d16455) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '1f228b08852985495a8af85f6d77bf05') in 0.053926 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000049 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Spark/Tex_Diffusion02A.png
+  artifactKey: Guid(7590c023585f9184baa55393682ee2bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Spark/Tex_Diffusion02A.png using Guid(7590c023585f9184baa55393682ee2bd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'fe88654f883973b95986efcf69a9701d') in 0.012695 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 8.629451 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Dirt01A.png
+  artifactKey: Guid(c24380873a6d27d4b8b9cc9364b12f77) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Dirt01A.png using Guid(c24380873a6d27d4b8b9cc9364b12f77) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e16ab12f3cf31277f0ffad51400fc6fa') in 0.020987 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.023142 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Dirt05A.png
+  artifactKey: Guid(c2b499441ef4a98468494f2f6fde09f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Decal_Dirt/Tex_Dirt05A.png using Guid(c2b499441ef4a98468494f2f6fde09f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '3e434836ef31a7084cc342d68a80ae31') in 0.020207 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 3.810130 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Electric/Tex_Elec02A.png
+  artifactKey: Guid(089092a6f01d128469592f0fe16ef4db) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Electric/Tex_Elec02A.png using Guid(089092a6f01d128469592f0fe16ef4db) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'f47ee9ab7ae1c26b6d3f65b159cb7268') in 0.018306 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000077 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Electric/Tex_Elec04A.png
+  artifactKey: Guid(5e4a924f6dfe7e94aa407575631d43c7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Electric/Tex_Elec04A.png using Guid(5e4a924f6dfe7e94aa407575631d43c7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '4fd6e494324d8324750c924ce4428181') in 0.039140 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.889790 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Electric/Tex_Elec06A.png
+  artifactKey: Guid(d7a73fb937875a54dab1d4665d2165c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Electric/Tex_Elec06A.png using Guid(d7a73fb937875a54dab1d4665d2165c0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e401853d3b1de468a3a483ceb20a49ab') in 0.015052 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Electric/Tex_Elec07A.png
+  artifactKey: Guid(5db817d119d6d9642bf1cbceeaddc4a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Electric/Tex_Elec07A.png using Guid(5db817d119d6d9642bf1cbceeaddc4a9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '0340ffa0ede62c136773bdba90b4be1b') in 0.049560 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Electric/Tex_Elec09A.png
+  artifactKey: Guid(9fc2373938cb1c64b938976025cd068d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Electric/Tex_Elec09A.png using Guid(9fc2373938cb1c64b938976025cd068d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '9d4f585890c41725ee280427e9a82349') in 0.022552 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000029 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Electric/Tex_Elec11A.png
+  artifactKey: Guid(8166d981c7401da42adc0a2ea0a0df73) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Electric/Tex_Elec11A.png using Guid(8166d981c7401da42adc0a2ea0a0df73) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '9967f62398099ae949210feb838cef30') in 0.022179 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000034 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Electric/Tex_Elec13A.png
+  artifactKey: Guid(581ecc1dfa02c6d4daaa3b5adf9c23de) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Electric/Tex_Elec13A.png using Guid(581ecc1dfa02c6d4daaa3b5adf9c23de) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '8b7c8e9c2fbc179c4432c30da5a9e219') in 0.086171 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 1.048497 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Electric/Tex_Elec14A.png
+  artifactKey: Guid(a57e98b471b1fd94f98d069360e0ecd1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Electric/Tex_Elec14A.png using Guid(a57e98b471b1fd94f98d069360e0ecd1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '1e6b10d5f027846a60b6395c75570ebb') in 0.017660 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.013687 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Electric/Tex_Elec16.png
+  artifactKey: Guid(c879c96b27de1c24db0610d5d9b8a940) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Electric/Tex_Elec16.png using Guid(c879c96b27de1c24db0610d5d9b8a940) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '2d31f6d90e7a31903ea71f19b5302cd6') in 0.020507 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.005708 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Electric/Tex_Elec18.png
+  artifactKey: Guid(42c28b6084bf0584a823201e6ebbe595) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Electric/Tex_Elec18.png using Guid(42c28b6084bf0584a823201e6ebbe595) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '8f3cf3c7edc17cc470357e003df83738') in 0.006043 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.017198 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Environment/Tex_Env01AStone.png
+  artifactKey: Guid(f4c32245b65f8654faa276ea27eb502a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Environment/Tex_Env01AStone.png using Guid(f4c32245b65f8654faa276ea27eb502a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'cbaaec585fa141ffb23b289f428cae8e') in 0.090363 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.004319 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Environment/Tex_Env02BLeaf.png
+  artifactKey: Guid(76efc62aa79b11343a8d215534551636) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Environment/Tex_Env02BLeaf.png using Guid(76efc62aa79b11343a8d215534551636) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'a8e0291b2fb2a6d33a5ba9ee24973711') in 0.041323 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 5.470181 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Environment/Tex_Env02CLeaf.png
+  artifactKey: Guid(c225fc5e03b475d4fa2df9bc2ab6827b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Environment/Tex_Env02CLeaf.png using Guid(c225fc5e03b475d4fa2df9bc2ab6827b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '3f17946087cd0ee370db915c6c4fbfac') in 0.017529 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.023880 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire01A.png
+  artifactKey: Guid(c424a57dd51eaaf47a1aaa0619627847) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire01A.png using Guid(c424a57dd51eaaf47a1aaa0619627847) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'de49353a2906b18e9101f90ef7316ea7') in 0.054124 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.034230 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire02B.png
+  artifactKey: Guid(907cd972b52718349955786e3830be3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire02B.png using Guid(907cd972b52718349955786e3830be3d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '664f7e3dfee467590d7ef47f26bff166') in 0.095771 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000835 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire02G.png
+  artifactKey: Guid(c5108522b2d068044976b3e06b8f600a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire02G.png using Guid(c5108522b2d068044976b3e06b8f600a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '1e8d341fd7812dee93655c62721172b8') in 0.014558 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000056 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire02H.png
+  artifactKey: Guid(88386ccf20e0b504cbf30a5983c24d82) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire02H.png using Guid(88386ccf20e0b504cbf30a5983c24d82) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '436dffb240b19519ecc89ca607faf2fd') in 0.036571 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.555651 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire02I.png
+  artifactKey: Guid(22edb5a5d58408247a2fea05717b1ce9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire02I.png using Guid(22edb5a5d58408247a2fea05717b1ce9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'e5ac266fbf4974d629f541987c527a04') in 0.047178 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire02L.png
+  artifactKey: Guid(398d62be326238d4d9ba1f78c8e07387) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire02L.png using Guid(398d62be326238d4d9ba1f78c8e07387) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'b6cb6ee320ceedc010b260f3a169c016') in 0.029549 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000066 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire03B.png
+  artifactKey: Guid(454c6a8732997e044bea3803b7aec4a3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire03B.png using Guid(454c6a8732997e044bea3803b7aec4a3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c4214b846e0a4461f146b82dcbd6a938') in 0.028583 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.008029 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire05A.png
+  artifactKey: Guid(d9cf014b09af6a3469b005eb50479b44) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire05A.png using Guid(d9cf014b09af6a3469b005eb50479b44) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '0cabb206dad0f6e8192aefff97602413') in 0.061424 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.029951 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire05C.png
+  artifactKey: Guid(6c18d0edff525d641bbde84752f6b6e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire05C.png using Guid(6c18d0edff525d641bbde84752f6b6e2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'cd7f0c49220f187d44df644a130fdf08') in 0.090615 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000629 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire05E.png
+  artifactKey: Guid(6576618b6db95274da01d2ec4c5995c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire05E.png using Guid(6576618b6db95274da01d2ec4c5995c9) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '3311803314929edd6739a11e3a4f17d4') in 0.006013 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.007344 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire05F.png
+  artifactKey: Guid(fd7268efa8c398f4a8fcf1afb3cc673a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire05F.png using Guid(fd7268efa8c398f4a8fcf1afb3cc673a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '27f40930f20b4a31b597c91b7cbbbd11') in 0.006707 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.032324 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire05H.png
+  artifactKey: Guid(42d4d07cb8be0ec4ca25b6c0cbf84882) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire05H.png using Guid(42d4d07cb8be0ec4ca25b6c0cbf84882) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'aeb0fbc61af7f659dbbed816da7303a3') in 0.018743 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.009226 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire05I.png
+  artifactKey: Guid(9eec01521e939e949ae881b94272dd82) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire05I.png using Guid(9eec01521e939e949ae881b94272dd82) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'b79d3ee21287822b4693b366fe45b039') in 0.006373 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000118 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire07.png
+  artifactKey: Guid(969e3f5bc844e3043bb4b34adbbeb0e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire07.png using Guid(969e3f5bc844e3043bb4b34adbbeb0e5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '77d9661e4d95677b8a36e96f3f6d23ed') in 0.011727 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 4.157967 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire09.png
+  artifactKey: Guid(8e4d323c7c3eb5e48bca109e4668cd9f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire09.png using Guid(8e4d323c7c3eb5e48bca109e4668cd9f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '0ec93f87f0c150c4d2811ec7bbf331c1') in 0.011898 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.024921 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire11.png
+  artifactKey: Guid(4900d5f26329caa4ba8d66593fbce19a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire11.png using Guid(4900d5f26329caa4ba8d66593fbce19a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '5d7f0c71fbe8c36b44dbb5ef265784d8') in 0.040827 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000030 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire14.png
+  artifactKey: Guid(4299b2924c3e26e42bfb2b4810239e4f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire14.png using Guid(4299b2924c3e26e42bfb2b4810239e4f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '6c80827eda423675ae7512d2111df9db') in 0.005878 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000071 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire13.png
+  artifactKey: Guid(a6dba60a193e008498a9676c7b4c9523) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire13.png using Guid(a6dba60a193e008498a9676c7b4c9523) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c7e6b4924f7870961ab7697642aa6ed4') in 0.105849 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire16.png
+  artifactKey: Guid(e71a1f95cd7145643a4d6d88acc36a22) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire16.png using Guid(e71a1f95cd7145643a4d6d88acc36a22) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'be9df946eb2fc0e1bf54971d69068d16') in 0.033779 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000086 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire18.png
+  artifactKey: Guid(e9402e304faf3904b92c19c42790c26b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire18.png using Guid(e9402e304faf3904b92c19c42790c26b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'fe898c9b583efbeae31c9122ab26ac85') in 0.046205 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.007012 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire19.png
+  artifactKey: Guid(cfbf839860a2c1f4cbfbfbac0fcb9eea) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire19.png using Guid(cfbf839860a2c1f4cbfbfbac0fcb9eea) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '9b29d0f56de46272be9d37a4058f47c6') in 0.045736 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire21.png
+  artifactKey: Guid(49910dbe8fb764245802818251c26d68) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire21.png using Guid(49910dbe8fb764245802818251c26d68) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '8c08642fab0d8fbd82758d325f204562') in 0.006410 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.007937 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire23.png
+  artifactKey: Guid(b230e47bb3984254e84e0dbb90d6444e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire23.png using Guid(b230e47bb3984254e84e0dbb90d6444e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '5d7ec68ac069bbba4ad6325266c50113') in 0.060004 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire25.png
+  artifactKey: Guid(3fc423f84e58b95459bafe7de81a3eeb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Fire/Tex_Fire25.png using Guid(3fc423f84e58b95459bafe7de81a3eeb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'd491db57e6123ace0197862ea0e25927') in 0.028450 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.005715 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/TEX_firewidth_02.png
+  artifactKey: Guid(23c4c46a9def99143ac392abd731500e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/TEX_firewidth_02.png using Guid(23c4c46a9def99143ac392abd731500e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '8abcab781915a7a8026c866238e9e134') in 0.015985 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.008682 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare01A.png
+  artifactKey: Guid(9047f990bec6cfa42b23462cdf7e5ee1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare01A.png using Guid(9047f990bec6cfa42b23462cdf7e5ee1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '1732260a7fbc1cbb820607cc8dab7f18') in 0.014211 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 5.874854 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare01C.png
+  artifactKey: Guid(54f6b79800d56f14a8c520dcfd295e44) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare01C.png using Guid(54f6b79800d56f14a8c520dcfd295e44) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '857caa2367a3a836b849149910e3aa4e') in 0.008271 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000035 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare02A.png
+  artifactKey: Guid(64d8b0abd8896e348b3812aec01b8f44) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare02A.png using Guid(64d8b0abd8896e348b3812aec01b8f44) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '85c332cb04e09bae01c2557ac371f346') in 0.057213 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.008628 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare02D.png
+  artifactKey: Guid(3a3b401fc6b21e84895b7903bad6452e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare02D.png using Guid(3a3b401fc6b21e84895b7903bad6452e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '6630bf5eb6767151fedce9b17c1a5aa2') in 0.006030 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.012375 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare02E.png
+  artifactKey: Guid(4d32b2b1111928d4da30651199326089) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare02E.png using Guid(4d32b2b1111928d4da30651199326089) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '067590e2502a5326544299bb0cec6ca4') in 0.019254 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.018841 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare03B.png
+  artifactKey: Guid(f148f50e4972af747855ca1ea8a94e69) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare03B.png using Guid(f148f50e4972af747855ca1ea8a94e69) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'a0e8b5cd141dd72d23eadbb7fad11162') in 0.007761 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.017677 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare04A.png
+  artifactKey: Guid(c61efac8cfe07054cbeab06f663bb6b3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare04A.png using Guid(c61efac8cfe07054cbeab06f663bb6b3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '5196ae8ccd8609443a51233e831ca206') in 0.007942 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 2.894216 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare04C.png
+  artifactKey: Guid(956c4778e3f61ec46ae4a7876e64511a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare04C.png using Guid(956c4778e3f61ec46ae4a7876e64511a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'f43b7d671edc59e9162b1b5bbabba4ac') in 0.023469 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare04E.png
+  artifactKey: Guid(1dcab7fa42a3786438bf0cab9ed63c9b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare04E.png using Guid(1dcab7fa42a3786438bf0cab9ed63c9b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '3fb13fd65ebab2fded1be302d696583c') in 0.024037 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare04F.png
+  artifactKey: Guid(581a0e538ef65b64e80f5da954f8f41b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare04F.png using Guid(581a0e538ef65b64e80f5da954f8f41b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c35d7cfdd7891b57cb6a3cabbd93abd9') in 0.006619 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare06A.png
+  artifactKey: Guid(0106005bde108af4e9d5bc88e0ecf304) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare06A.png using Guid(0106005bde108af4e9d5bc88e0ecf304) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '18929a3433725f2528106fcda93efa37') in 0.007274 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.006241 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare07A.png
+  artifactKey: Guid(5789b8ba4c7692743a9419b59aac143a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare07A.png using Guid(5789b8ba4c7692743a9419b59aac143a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'f718bfa396dd973ac6ce6772a81de101') in 0.029804 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.004888 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare10A.png
+  artifactKey: Guid(16218007278d57d4dbdb46bcff97ad1b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare10A.png using Guid(16218007278d57d4dbdb46bcff97ad1b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '9653d4f83e95d4c2010bf2896acfe384') in 0.065737 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 1.083813 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare11A.png
+  artifactKey: Guid(2486eb53ae417a64e9c07be272e03a38) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare11A.png using Guid(2486eb53ae417a64e9c07be272e03a38) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '711af752bd55daa8325b4408465cb91e') in 0.005896 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.010674 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare13A.png
+  artifactKey: Guid(63b15bd5c5bb1ea418f90f86f50996b3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare13A.png using Guid(63b15bd5c5bb1ea418f90f86f50996b3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '640aada7495358fb15eee9ef9ad8f2e4') in 0.039030 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.011709 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare14B.png
+  artifactKey: Guid(f9cb811f466ec754e9c1384fb768a75a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare14B.png using Guid(f9cb811f466ec754e9c1384fb768a75a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '389cc114ff029c6c66933618fbf54f29') in 0.043855 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000025 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare16.png
+  artifactKey: Guid(60cc5cb090083194081dc7434f2486ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare16.png using Guid(60cc5cb090083194081dc7434f2486ed) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'fdb959835597e113ecf59c6ea3075ae4') in 0.022020 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.005983 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare17.png
+  artifactKey: Guid(4f90ea26d2f1aae47bd1022bd3b5722d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare17.png using Guid(4f90ea26d2f1aae47bd1022bd3b5722d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '7c8c0efe84c49525a4c79507ebfa0b44') in 0.034858 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.012393 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare19.png
+  artifactKey: Guid(65717da0476b3b04cb82a206cc63bceb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare19.png using Guid(65717da0476b3b04cb82a206cc63bceb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '9a20e377314056ebe85026a19a54e890') in 0.015479 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 1.271554 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare21.png
+  artifactKey: Guid(a569657619358d0499c562dc24a75f58) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare21.png using Guid(a569657619358d0499c562dc24a75f58) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'fc0fb8e3c42ed6d69b51c9726d6a5622') in 0.006796 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.027053 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare23.png
+  artifactKey: Guid(8d3de8dfa31e5fd479c1f92e92396b14) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare23.png using Guid(8d3de8dfa31e5fd479c1f92e92396b14) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'f347e8caf1722c7903822db381f43a13') in 0.017580 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.003003 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare24.png
+  artifactKey: Guid(fcb9ddbb616728042bcada3b94956ed4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare24.png using Guid(fcb9ddbb616728042bcada3b94956ed4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '476804633a8077ff7d8275665125989f') in 0.006752 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.003637 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare25.png
+  artifactKey: Guid(04179e6b3f1c2f640b4db34098c4c306) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare25.png using Guid(04179e6b3f1c2f640b4db34098c4c306) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '7ff743852bd750dbb0bef80decdc1284') in 0.020429 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare27.png
+  artifactKey: Guid(0bf68fa381f447d4aac1e0eb0d0a090c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Flares/Tex_Flare27.png using Guid(0bf68fa381f447d4aac1e0eb0d0a090c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'a27dd70269e0bc123379528fa23dae23') in 0.022044 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.004020 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow01A.png
+  artifactKey: Guid(a60ffb048ba5b1541a497c3da4289428) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow01A.png using Guid(a60ffb048ba5b1541a497c3da4289428) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '2bea47da7ec1fdffa283b33ef2de3445') in 0.024950 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.029273 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow01C.png
+  artifactKey: Guid(d06be679ab593354a90716555bee1617) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow01C.png using Guid(d06be679ab593354a90716555bee1617) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '2b412d53d505a64092db60e2ed307236') in 0.007052 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 2.082177 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow01D.png
+  artifactKey: Guid(bfad7d519d1846642bd4794df45d60a0) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow01D.png using Guid(bfad7d519d1846642bd4794df45d60a0) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'd9fae9c3f5663007e9d5caf763535bd7') in 0.006845 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.007412 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow01F.png
+  artifactKey: Guid(a2dce67795e507e448a8e53523d317a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow01F.png using Guid(a2dce67795e507e448a8e53523d317a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'dee6742b5cf9a96061c7baea1005767f') in 0.006965 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.031740 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow01F02.png
+  artifactKey: Guid(f123f36a514a21a468aad723b45e8123) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow01F02.png using Guid(f123f36a514a21a468aad723b45e8123) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '2e0bd0e808d7527bc6d639566dadc1e4') in 0.019077 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.214594 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow01K.png
+  artifactKey: Guid(a05ce170eaf34b84aa8b84864da0e7a4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow01K.png using Guid(a05ce170eaf34b84aa8b84864da0e7a4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '0f69a953ffd4c64a3036dc6fd146cf96') in 0.016525 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 1.092186 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow02A.png
+  artifactKey: Guid(f60e1deda6ad859408d9a7b500522a3c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow02A.png using Guid(f60e1deda6ad859408d9a7b500522a3c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'ae974034a4379f6f787f1a1f13c7ad39') in 0.008302 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.008654 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow03A.png
+  artifactKey: Guid(2a65d6fe39755ec4f81b9e8c9980bd9b) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow03A.png using Guid(2a65d6fe39755ec4f81b9e8c9980bd9b) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'be112403fc55090478be0084fd4de364') in 0.006713 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.004198 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow04A.png
+  artifactKey: Guid(98f52cdd027ea7a4195e1428b8a20bdb) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow04A.png using Guid(98f52cdd027ea7a4195e1428b8a20bdb) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '6687bded0120978e70011bc057e91336') in 0.009592 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.007722 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow04B.png
+  artifactKey: Guid(725786234fdfdb5408a5c0a83a5c739f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow04B.png using Guid(725786234fdfdb5408a5c0a83a5c739f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '156eb1a3d856d2011d850d9f7cef3241') in 0.006694 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.008497 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow04C2.png
+  artifactKey: Guid(432685ee70bb002408b697da485fa85d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow04C2.png using Guid(432685ee70bb002408b697da485fa85d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '520e018bebf6c8fbc8db4ced6a16ae30') in 0.007074 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.017149 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow04CRot.png
+  artifactKey: Guid(750c9d71d2404a44ca671ee6a441bac1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow04CRot.png using Guid(750c9d71d2404a44ca671ee6a441bac1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '7c6fa938c7e4368157a242a6f7cceebc') in 0.018930 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.050440 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow04D.png
+  artifactKey: Guid(104bef9cb89ada94ea184cc8ddbb6172) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow04D.png using Guid(104bef9cb89ada94ea184cc8ddbb6172) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'a5095a0a750fca781bda41c919e4eaeb') in 0.004680 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 4.747736 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow04E_Rot.png
+  artifactKey: Guid(b4fe57b580af14e4a94921c1053c9598) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow04E_Rot.png using Guid(b4fe57b580af14e4a94921c1053c9598) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'ce961613f57e7966049d3a4fc05cf9a0') in 0.005844 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.016909 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow05A.png
+  artifactKey: Guid(0a98b4b4f06679c479ff2c493d2311df) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow05A.png using Guid(0a98b4b4f06679c479ff2c493d2311df) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '86a1d6adc3dd9515d66f7b2977ac9d26') in 0.019099 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.004221 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow07A.png
+  artifactKey: Guid(7ff55c2c0c05b014e9b5bcb8855cb608) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow07A.png using Guid(7ff55c2c0c05b014e9b5bcb8855cb608) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '572d4b1486120a6cb060235865a0ca77') in 0.038580 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.008688 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow08A.png
+  artifactKey: Guid(0ecf5147fe5167245a2bdc6027b3c384) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow08A.png using Guid(0ecf5147fe5167245a2bdc6027b3c384) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '489061e1bcb85c105aa75bd32c830a46') in 0.012374 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.011047 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow10A.png
+  artifactKey: Guid(e1144770a2a654e41887df4f22d84f7a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow10A.png using Guid(e1144770a2a654e41887df4f22d84f7a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '84254186ac92e5b6d9c7d4875dd0be4f') in 0.006749 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.008010 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow12A.png
+  artifactKey: Guid(1469098a91cb7a548872c9fc4abc8860) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow12A.png using Guid(1469098a91cb7a548872c9fc4abc8860) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '241812bb24eb1114aff700f35823a1dd') in 0.046532 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.008973 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow14.png
+  artifactKey: Guid(62014496435ceb743ab4cbf998d71204) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Mask/Tex_Glow14.png using Guid(62014496435ceb743ab4cbf998d71204) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '6ae141c190335413efc845e38b6e5ef8') in 0.005285 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 4.028452 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Environment/Tex_Stone_01_N.png
+  artifactKey: Guid(34322603b5d6d85428af35e783e2d1f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Environment/Tex_Stone_01_N.png using Guid(34322603b5d6d85428af35e783e2d1f4) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '903d77556b34883dacc272595f32427e') in 0.005842 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.003966 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Environment/Tex_Stone_02.png
+  artifactKey: Guid(0a4a889718bece24ea4a4844932a44ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Environment/Tex_Stone_02.png using Guid(0a4a889718bece24ea4a4844932a44ff) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '5739fb3a5851624068c1b2ab259c0c1e') in 0.092409 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000033 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/UI/Tex_UI_BackdoorShield_02.png
+  artifactKey: Guid(3300deeafe47f3c4da1dcda285363d5e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/UI/Tex_UI_BackdoorShield_02.png using Guid(3300deeafe47f3c4da1dcda285363d5e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'a13adee0ec79c99adb2baf921b03a3cb') in 0.112230 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.042771 seconds.
+  path: Assets/ZuChuan_IMG/龙之谷资源整理20100810/timestop.dds
+  artifactKey: Guid(5a059423e31bc6f4ba1dc47d468d7b90) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/龙之谷资源整理20100810/timestop.dds using Guid(5a059423e31bc6f4ba1dc47d468d7b90) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '31e74a063c13c2087c9bb6bd1d2f42b1') in 0.079640 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/ZuChuan_IMG/龙之谷资源整理20100810/timestop_restric_emissive.dds
+  artifactKey: Guid(81df3179a0776554b830031798bb1195) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/龙之谷资源整理20100810/timestop_restric_emissive.dds using Guid(81df3179a0776554b830031798bb1195) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '647725b5f7373f692e25bc2c91b82d54') in 0.007367 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.972387 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke10A.png
+  artifactKey: Guid(0a85108bbae4db148b95aca86984aca2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke10A.png using Guid(0a85108bbae4db148b95aca86984aca2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '43b1ab49225fab907028986fd82a6220') in 0.080692 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.033377 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke11A.png
+  artifactKey: Guid(79526f1142d6ed44d80c22f66fa7cdaf) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke11A.png using Guid(79526f1142d6ed44d80c22f66fa7cdaf) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '57b0411eaac0a2f13b869c0f97cd570a') in 0.044099 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke14A.png
+  artifactKey: Guid(2c43b28247da0a346aed097fe6172cd7) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke14A.png using Guid(2c43b28247da0a346aed097fe6172cd7) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c9deccd46360cb06c0ea8d53a74afbca') in 0.014456 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000026 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke17A.png
+  artifactKey: Guid(d17ed69f07caeb3478b3068d9ddee318) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke17A.png using Guid(d17ed69f07caeb3478b3068d9ddee318) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '86a5973c5aaea25645b89e69e99ae286') in 0.026965 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke17C.png
+  artifactKey: Guid(eb17ebac9b5d8ad44b1d1740964fe39d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke17C.png using Guid(eb17ebac9b5d8ad44b1d1740964fe39d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '4d011c15b122dc78d8c9be2dab08d0cc') in 0.006470 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.054338 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke17D.png
+  artifactKey: Guid(957696a03545efc4b92492b53c726596) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke17D.png using Guid(957696a03545efc4b92492b53c726596) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '7dbd6e03cd09fce563a9e37edef52bf2') in 0.073144 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000037 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke18A.png
+  artifactKey: Guid(c166cdb9563e5a8409883db22cd191a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke18A.png using Guid(c166cdb9563e5a8409883db22cd191a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '78b078ba72705d608c85f8c068e9efe1') in 0.076516 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.007940 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke20.png
+  artifactKey: Guid(ea3302091b70060478ac875f8e3366c1) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke20.png using Guid(ea3302091b70060478ac875f8e3366c1) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '4e409157be9712af3657bfb02b049ca7') in 0.081268 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.010896 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke21_Normal.png
+  artifactKey: Guid(81d5558d01fb63b4784b38e8da8d7de6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke21_Normal.png using Guid(81d5558d01fb63b4784b38e8da8d7de6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '1230affcbf49e7363b7594584ba374fb') in 0.009222 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.028175 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke22_Normal.png
+  artifactKey: Guid(dc10d3d340af9484585ab9e8e851be4a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke22_Normal.png using Guid(dc10d3d340af9484585ab9e8e851be4a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'eb46619c752604544b0bcc8b900e14f9') in 0.026761 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.005408 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke24.png
+  artifactKey: Guid(9a35847184da8274ab3f9120d37a11d3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke24.png using Guid(9a35847184da8274ab3f9120d37a11d3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '41c81a584ab894a07d7a87c8a000a72a') in 0.078870 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000020 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke25_Normal.png
+  artifactKey: Guid(746af8f58a634ad4185a75a153793281) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke25_Normal.png using Guid(746af8f58a634ad4185a75a153793281) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '29334d923543ed64bd1d2ad013173710') in 0.032579 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.007391 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke26.png
+  artifactKey: Guid(1f22b71fb31e5d54ca40ff82ede5d221) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke26.png using Guid(1f22b71fb31e5d54ca40ff82ede5d221) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '9496fe89478ee15e2bd8dc09c8095500') in 0.141003 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.007182 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke27.png
+  artifactKey: Guid(fee8d2b38f6e0c6479aade2328c8773e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke27.png using Guid(fee8d2b38f6e0c6479aade2328c8773e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '1cac6dc498e2064d834914387e78d544') in 0.046047 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000849 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke28.png
+  artifactKey: Guid(be4d30a18f37a444f9f8397cd0999273) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke28.png using Guid(be4d30a18f37a444f9f8397cd0999273) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '9591c0832c79df53c73fb92241095fe2') in 0.090777 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000027 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke28_Normal.png
+  artifactKey: Guid(41133e380561b6a409a0ecb117b7d2f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke28_Normal.png using Guid(41133e380561b6a409a0ecb117b7d2f6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '15e1edf6b087c0ce24ba4c9a01b84c2f') in 0.075176 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000028 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke29_Normal.png
+  artifactKey: Guid(93e593377b544124eb498ddfcb3b7d26) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke29_Normal.png using Guid(93e593377b544124eb498ddfcb3b7d26) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'fc0d827aa38dcd494e2afb89fd229a15') in 0.013626 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.033486 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke31.png
+  artifactKey: Guid(6d0b2bcf051b6724a9ca41ebb1eaa98c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke31.png using Guid(6d0b2bcf051b6724a9ca41ebb1eaa98c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '895eb1bb2a7173dad9910022ec3ce1d8') in 0.072452 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 3.862646 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke07A.png
+  artifactKey: Guid(20027c63c5e108a42a10f7c52f83a875) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke07A.png using Guid(20027c63c5e108a42a10f7c52f83a875) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '4e3a7befc1883fdd61e7225b3d941bd2') in 0.124222 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke08B.png
+  artifactKey: Guid(35f034d8e9f2a544c89a1cd37a74fc06) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke08B.png using Guid(35f034d8e9f2a544c89a1cd37a74fc06) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '1a19993b4e38393c6c7f917607869a9e') in 0.009556 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.012434 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke08C.png
+  artifactKey: Guid(06eca22a0cb0e8b4da77a33b1203448c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke08C.png using Guid(06eca22a0cb0e8b4da77a33b1203448c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '6af81ad0d8b82ac4ea65aad5482ff6d0') in 0.006337 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.017474 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke09A.png
+  artifactKey: Guid(0bfbeb6e2f117ba4085a23d4c46cb493) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke09A.png using Guid(0bfbeb6e2f117ba4085a23d4c46cb493) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'b6be409731ccc47baaa60a85fc7d9cd6') in 0.016883 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.008639 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke09B.png
+  artifactKey: Guid(47d9e4fee5a15d141b9e749be84fa4b5) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke09B.png using Guid(47d9e4fee5a15d141b9e749be84fa4b5) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'a00a4889e38307b9ac2470f5dad8b01b') in 0.007212 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.009391 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke09G.png
+  artifactKey: Guid(64bcd531a2937c543b32100f8f2f183a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke09G.png using Guid(64bcd531a2937c543b32100f8f2f183a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'f4b5527fcd13293b47cd448a467d5605') in 0.058234 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 4.757881 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke02A.png
+  artifactKey: Guid(03854a91127ba154296ae3d735ada905) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke02A.png using Guid(03854a91127ba154296ae3d735ada905) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '82533326ddc9659ad84d845b1d8e94fe') in 0.074837 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.004643 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke03A.png
+  artifactKey: Guid(ca8f139aff1075443b3b39a3b7c4b5dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke03A.png using Guid(ca8f139aff1075443b3b39a3b7c4b5dd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c5a772bede07e9d1b03f06c622e0dafc') in 0.041472 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.011116 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke04B.png
+  artifactKey: Guid(15edf1d73d85cbe44b3216ffe0e19a4e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke04B.png using Guid(15edf1d73d85cbe44b3216ffe0e19a4e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '0bf737b622f65206d3c07e6533efb42f') in 0.061579 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 0.000031 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke06A.png
+  artifactKey: Guid(c7f70b3d67fcc424e8861a629892540d) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke06A.png using Guid(c7f70b3d67fcc424e8861a629892540d) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '1ce9d698ee79b83576d711696bc1d6b3') in 0.011940 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 47.589402 seconds.
+  path: Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke09F.png
+  artifactKey: Guid(d636732a741414e4db4d9ff8b5eb9989) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/运星一号PNG贴图包/Dust_Smoke/Tex_Smoke09F.png using Guid(d636732a741414e4db4d9ff8b5eb9989) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'a5d2d9be6c5468bc046913d1d55ffbd1') in 0.006982 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 1853.436898 seconds.
+  path: Assets/ZuChuan_IMG/战争仪式shader%2Bmaterial%2Btex
+  artifactKey: Guid(39f109e6c74739e40a20b291611878cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/战争仪式shader%2Bmaterial%2Btex using Guid(39f109e6c74739e40a20b291611878cd) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '44c050fa9ab11e834dbc14d120dc81fe') in 0.036369 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 0.966163 seconds.
+  path: Assets/ZuChuan_IMG/战争仪式shader%2Bmaterial%2Btex/贴图
+  artifactKey: Guid(f369f911857712744bfdb526dbc43dfe) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/战争仪式shader%2Bmaterial%2Btex/贴图 using Guid(f369f911857712744bfdb526dbc43dfe) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '6f672b8451a597e0cb133eded9726570') in 0.000516 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 90.325999 seconds.
+  path: Assets/ZuChuan_IMG/战争仪式shader%2Bmaterial%2Btex/贴图/Materials/Particle_CampaignMarker_01.mat
+  artifactKey: Guid(f60fbe32c16309d40a0da59254777df6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/战争仪式shader%2Bmaterial%2Btex/贴图/Materials/Particle_CampaignMarker_01.mat using Guid(f60fbe32c16309d40a0da59254777df6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '61bfc97c2707636518c5d03b9a026f54') in 0.057911 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 6.586539 seconds.
+  path: Assets/ZuChuan_IMG/战争仪式shader%2Bmaterial%2Btex/贴图/Particle_CampaignMarker_01.png
+  artifactKey: Guid(b4d19a4717a73d142ac07a3547194faa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/战争仪式shader%2Bmaterial%2Btex/贴图/Particle_CampaignMarker_01.png using Guid(b4d19a4717a73d142ac07a3547194faa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '916bd11579eb32c43a56957965c1cdd1') in 0.006128 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 2.574021 seconds.
+  path: Assets/ZuChuan_IMG/战争仪式shader%2Bmaterial%2Btex/贴图/Materials/Particle_CampaignMarker_01.mat
+  artifactKey: Guid(f60fbe32c16309d40a0da59254777df6) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/ZuChuan_IMG/战争仪式shader%2Bmaterial%2Btex/贴图/Materials/Particle_CampaignMarker_01.mat using Guid(f60fbe32c16309d40a0da59254777df6) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '435e83fa7d04b8776fe53180bde88f10') in 0.007888 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 6934.299843 seconds.
+  path: Assets/Scenes/刀光场景.unity
+  artifactKey: Guid(c4debfdb783c11545b20e57e243e5c6f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes/刀光场景.unity using Guid(c4debfdb783c11545b20e57e243e5c6f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '7af509a705519113216c65fd717065b0') in 0.024960 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time since last request: 49.736110 seconds.
+  path: Assets/Explode_YanWu.mat
+  artifactKey: Guid(ffed7f7aad5882343889996f513f475f) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Explode_YanWu.mat using Guid(ffed7f7aad5882343889996f513f475f) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '4855a9e01d4b8318474fbbac018eea23') in 0.179235 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 2
+========================================================================
+Received Import Request.
+  Time since last request: 12.314931 seconds.
+  path: Assets/Action/@FollowedSkillB.FBX
+  artifactKey: Guid(229ffd563237d3549875de39c6dae1f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Action/@FollowedSkillB.FBX using Guid(229ffd563237d3549875de39c6dae1f2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: '0bb43394f989bfb4a218760a04d92a3f') in 0.567585 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 261
+========================================================================
+Received Import Request.
+  Time since last request: 1027.988352 seconds.
+  path: Assets/Action/@DevilBlader_SkillC.FBX
+  artifactKey: Guid(5f4252626a74e954dad8e03f848fa10c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Action/@DevilBlader_SkillC.FBX using Guid(5f4252626a74e954dad8e03f848fa10c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+[PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'd7c8981553201768b97293c9efe95648') in 0.190271 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 233
+========================================================================
+Received Import Request.
+  Time since last request: 14.777127 seconds.
+  path: Assets/Action/@DevilBlader_SkillCTimeline.playable
+  artifactKey: Guid(b97740f1a95d67e43b9c3fd9361c60a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Action/@DevilBlader_SkillCTimeline.playable using Guid(b97740f1a95d67e43b9c3fd9361c60a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'be9fe93f96e9edeaf980dc82ec59d34f') in 0.066892 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time since last request: 3001.149807 seconds.
+  path: Assets/Action/@DevilBlader_SkillCTimeline.playable
+  artifactKey: Guid(b97740f1a95d67e43b9c3fd9361c60a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Action/@DevilBlader_SkillCTimeline.playable using Guid(b97740f1a95d67e43b9c3fd9361c60a2) Importer(815301076,1909f56bfc062723c751e8b465ee728b) [PhysX] Initialized MultithreadedTaskDispatcher with 16 workers.
+ -> (artifact id: 'c923b08215582d1b5fe29e07bef27400') in 0.145305 seconds
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4

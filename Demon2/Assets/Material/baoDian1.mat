@@ -1,0 +1,315 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: baoDian1
+  m_Shader: {fileID: 4800000, guid: b3e8a4cfad1d2124fa05af1f5152128d, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _MAIN_SPLIT_R
+  - _MASK_SPLIT_R
+  m_InvalidKeywords:
+  - _ALPHATEST_ON
+  - _TOGGLESWITCH0_ON
+  - _TOGGLESWITCH1_ON
+  - _TOGGLESWITCH4_ON
+  - _TOGGLESWITCH7_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DissTextuers:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Dissolove_tex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Dissolvegradent:
+        m_Texture: {fileID: 2800000, guid: 610af03ae277405418c94c6f36562fd9, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Gradent_tex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTextures:
+        m_Texture: {fileID: 2800000, guid: b69a1034d17b83c458b72cb4a2af74f4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Main_tex:
+        m_Texture: {fileID: 2800000, guid: b69a1034d17b83c458b72cb4a2af74f4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Mask_tex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Noise_tex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Rongjie:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Tex_Base:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Tex_Gradent:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureDistor:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureMask2:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureSample0:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureVertexoff:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TextureVertexoff1:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Vertex_tex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _base:
+        m_Texture: {fileID: 2800000, guid: b69a1034d17b83c458b72cb4a2af74f4, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _mask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _tex4coord2:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _tex4coord3:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _tex4coord4:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _texcoord2:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AddBlend: 10
+    - _Base_scale: 1
+    - _BumpScale: 1
+    - _ColorMask: 15
+    - _Cull_Mode: 0
+    - _Custom: 0
+    - _Cutoff: 0.5
+    - _Depth: 2
+    - _Depth_fade: 0
+    - _Desatruate: 0
+    - _DetailNormalMapScale: 1
+    - _Dissolve: 0
+    - _Dissolve_Rotator: 0
+    - _Dissolve_edge: 0
+    - _Dissolve_gradent_Rotator: 0
+    - _Dissolve_soft: 0.487
+    - _Dissolve_speed_U: 0
+    - _Dissolve_speed_V: 0
+    - _Dissolve_tex_radial: 0
+    - _Dissove_tex_clamp: 0
+    - _DstBlend: 0
+    - _FixedPower1: 0.5
+    - _Float0: 0
+    - _Float1: 0
+    - _Float10: 0
+    - _Float11: 0
+    - _Float12: 0
+    - _Float13: 0
+    - _Float14: 0
+    - _Float15: 0
+    - _Float16: 0
+    - _Float17: 0
+    - _Float19: 1
+    - _Float2: 0
+    - _Float20: 1
+    - _Float22: 0.1
+    - _Float27: 0
+    - _Float3: 0
+    - _Float30: 0
+    - _Float4: 0
+    - _Float5: 0
+    - _Float6: 1
+    - _Float7: 0
+    - _Float8: 1
+    - _Float9: 0
+    - _Fresnel_one_minus: 0
+    - _Fresnel_power: 1
+    - _Fresnelpower: 1
+    - _GlossMapScale: 1
+    - _Glossiness: 0.5
+    - _GlossyReflections: 1
+    - _Gradent_Rotator: 0
+    - _Gradent_speed_U: 0
+    - _Gradent_speed_V: 0
+    - _Gradent_tex_radial: 0
+    - _Main_Rotator: 0
+    - _Main_Split: 0
+    - _Main_speed_U: 0
+    - _Main_speed_V: 0
+    - _Main_tex_clamp: 0
+    - _Main_tex_radial: 0
+    - _Mask_Rotator: 0
+    - _Mask_Split: 0
+    - _Mask_speed_U: 0
+    - _Mask_speed_V: 0
+    - _Mask_tex_clamp: 0
+    - _Mask_tex_radial: 0
+    - _Metallic: 0
+    - _Mode: 1
+    - _Noise_Rotator: 0
+    - _Noise_scale: 0
+    - _Noise_speed_U: 0
+    - _Noise_speed_V: 0
+    - _Noise_tex_radial: 0
+    - _OcclusionStrength: 1
+    - _Opacity_power: 1
+    - _Opacity_scale: 1
+    - _Opacoty: 1
+    - _Parallax: 0.02
+    - _RJ: 1.04
+    - _RJ_line: 0
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _ToggleSwitch0: 1
+    - _ToggleSwitch1: 1
+    - _ToggleSwitch10: 0
+    - _ToggleSwitch11: 0
+    - _ToggleSwitch2: 0
+    - _ToggleSwitch3: 0
+    - _ToggleSwitch4: 1
+    - _ToggleSwitch5: 0
+    - _ToggleSwitch6: 0
+    - _ToggleSwitch7: 1
+    - _ToggleSwitch8: 0
+    - _ToggleSwitch8ff: 0
+    - _ToggleSwitch9: 0
+    - _UVSec: 0
+    - _UseUIAlphaClip: 0
+    - _Use_Depth_fade: 0
+    - _Use_base_color: 1
+    - _Use_dissolve_gradent: 0
+    - _Use_fresnel_color: 0
+    - _Use_fresnel_opacity: 0
+    - _Vertex_Rotator: 0
+    - _Vertex_scale: 0
+    - _Vertex_speed_U: 0
+    - _Vertex_speed_V: 0
+    - _Vertex_tex_radial: 0
+    - _ZWrite: 1
+    - __dirty: 1
+    - _base_U: 1
+    - _base_V: 0
+    - _dissPoweror: 0
+    - _lizi_RJswitch: 0
+    - _lizi_uv_switch: 0
+    - _u_speed: 1
+    - _v_speed: 0
+    m_Colors:
+    - _Base_control: {r: 1, g: 1, b: 0, a: 0}
+    - _ClipRect: {r: -32767, g: -32767, b: 32767, a: 32767}
+    - _Color: {r: 1, g: 1, b: 1, a: 1}
+    - _Dissolve_Tex: {r: 1, g: 1, b: 0, a: 0}
+    - _Dissolve_color: {r: 0, g: 0, b: 0, a: 0}
+    - _Dissolve_gradent_Tex: {r: 1, g: 1, b: 0, a: 0}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _FreiColor: {r: 1, g: 0.23839766, b: 0.23455065, a: 1}
+    - _FreiColor1: {r: 1, g: 1, b: 1, a: 1}
+    - _Fresnel_color: {r: 0, g: 0, b: 0, a: 0}
+    - _Gradent_Tex: {r: 1, g: 1, b: 0, a: 0}
+    - _Gradent_color: {r: 1, g: 1, b: 1, a: 1}
+    - _Main_Tex: {r: 0.31, g: 1, b: 0, a: 0}
+    - _Main_color: {r: 1, g: 1, b: 1, a: 1}
+    - _Mask_Tex: {r: 1, g: 1, b: 0, a: 0}
+    - _Noise_Tex: {r: 1, g: 1, b: 0, a: 0}
+    - _Vector0: {r: 0, g: 0, b: 0, a: 0}
+    - _Vertex_Tex: {r: 1, g: 1, b: 0, a: 0}
+    - _colorline: {r: 31.999996, g: 19.28284, b: 2.010471, a: 0}
+    - _line_color: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
